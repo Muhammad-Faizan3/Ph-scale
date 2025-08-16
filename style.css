@@ -1,0 +1,146 @@
+.container{
+    width: 1000px;
+    height: 592px;
+    background-color: rgb(236, 231, 231);
+    border: 1px solid black;
+}
+h1{
+    font-size: 40px;
+    font-family: sans-serif;
+    padding-left: 8px;
+    background-color: white;
+}
+.two{
+font-size: 14px;
+font-family: sans-serif;
+padding: 8px;
+background-color: rgb(60, 60, 203);
+color: white;
+}
+
+.two{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 1;
+    background-color: rgb(60, 60, 203);
+    color: white;
+    }
+    
+.three{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.9;
+    background-color: rgb(60, 60, 203);
+    color: white;
+    }
+    
+.four{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.8;
+    background-color: rgb(60, 60, 203);
+    color: white;
+    }
+    
+.five{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.7;
+    background-color: rgb(60, 60, 203);
+    color: white;
+    }
+    
+.six{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.6;
+    background-color: rgb(60, 60, 203);
+    color: white;
+    }
+    
+.seven{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.5;
+    background-color: rgb(60, 60, 203);
+    color: white;
+    }
+    
+.eight{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.4;
+    background-color: rgb(60, 60, 203);
+    color: white;
+    }
+    
+.nine{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    background-color: rgb(50, 191, 45);
+    color: white;
+    }
+
+.ten{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.6;
+    background-color: rgb(230, 92, 115);
+    color: white;
+    }
+.elaven{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.7;
+    background-color: rgb(230, 92, 115);
+    color: white;
+    }
+.tolave{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.8;
+    background-color: rgb(230, 92, 115);
+    color: white;
+    }
+.thiten{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 0.9;
+    background-color: rgb(230, 92, 115);
+    color: white;
+    }
+.fouten{
+        font-size: 14px;
+        font-family: sans-serif;
+        padding: 8px;
+        opacity: 1;
+        background-color: rgb(230, 92, 115);
+        color: white;
+        }   
+.one{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    opacity: 1.2;
+    background-color: rgb(216, 55, 82);
+    color: white;
+    }
+.fivten{
+    font-size: 14px;
+    font-family: sans-serif;
+    padding: 8px;
+    background-color: rgb(199, 32, 60);
+    color: white;
+    }
